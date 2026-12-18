@@ -9,6 +9,8 @@ export const LINKS = {
 };
 
 export const NAV = [
+  { label: "inspiration", href: "/inspiration" },
+  { label: "learnings", href: "/learnings" },
   { label: "YouTube", href: LINKS.youtube },
   { label: "Instagram", href: LINKS.instagram },
   { label: "LinkedIn", href: LINKS.linkedin },
