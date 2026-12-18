@@ -424,3 +424,12 @@ section nav {
 .intro p + p {
   margin-top: 0.6em;
 }
+
+/* A pulled line inside an essay: set apart by a thin rule, not by size. */
+.essay blockquote {
+  margin: 0;
+  padding-left: 1rem;
+  border-left: 2px solid var(--rule);
+  color: var(--muted);
+  font-style: italic;
+}
