@@ -1,12 +1,13 @@
-import List from "@/src/components/List";
+import EssayList from "@/src/components/EssayList";
 import Page from "@/src/components/Page";
-import { INTRO } from "@/src/content/learnings";
+import { INTRO, sortedEssays } from "@/src/content/learnings";
 
 export default function Learnings() {
   return (
     <Page title="learnings">
+      <p className="year-label">{INTRO}</p>
       <div className="stack">
-        <List groups={[{ items: INTRO }]} />
+        <EssayList essays={sortedEssays()} />
       </div>
     </Page>
   );

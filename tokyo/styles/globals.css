@@ -8,6 +8,7 @@
   --link: #3b82f6;
   --link-hover: #1d4ed8;
   --rule: #e5e5e5;
+  --accent: #ef4444;
 }
 
 [data-theme="dark"] {
@@ -17,6 +18,7 @@
   --link: #60a5fa;
   --link-hover: #93c5fd;
   --rule: #44403c;
+  --accent: #f87171;
 }
 
 *,
@@ -349,4 +351,76 @@ section nav {
 .viewer-close:hover {
   color: var(--link-hover);
   text-decoration: underline;
+}
+
+/* Inspiration list: tighter than the default subpage rhythm, since it is long
+   and scanned. Entries marked loved take the accent colour. */
+.page .content-item + .content-item {
+  margin-top: 0.6em;
+}
+
+.page .content-list .line + .line {
+  margin-top: 0;
+}
+
+.meta,
+.note {
+  color: var(--muted);
+}
+
+.note {
+  padding-left: 1rem;
+  margin-top: 0.15em;
+}
+
+.loved,
+.loved a {
+  color: var(--accent);
+}
+
+/* Essays index: title left, date right, a hairline between rows. */
+.essay-list {
+  border-top: 1px solid var(--rule);
+}
+
+.essay-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.essay-date {
+  color: var(--muted);
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+/* An essay: plain flowing text, with bullets kept as bullets. */
+.essay {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1em;
+}
+
+.essay h3 {
+  margin: 0.6em 0 0;
+  font-size: 1em;
+  font-weight: 650;
+}
+
+.essay ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.essay li + li {
+  margin-top: 0.6em;
+}
+
+/* A short intro read as one passage, not as separate sections. */
+.intro p + p {
+  margin-top: 0.6em;
 }
