@@ -20,7 +20,7 @@ export const ITEMS = [
   { key: "sonny-boy", href: "https://myanimelist.net/anime/48849", name: "sonny boy", meta: "anime" },
   { key: "ultraman-tiga", href: "https://en.wikipedia.org/wiki/Ultraman_Tiga", name: "ultraman tiga", meta: "tv" },
   { key: "doraemon", href: "https://myanimelist.net/anime/2471", name: "doraemon", meta: "anime" },
-  { key: "rick-rubin", href: "https://en.wikipedia.org/wiki/Rick_Rubin", name: "rick rubin" },
+  { key: "rick-rubin", href: "https://www.youtube.com/watch?v=ABTbvfkYKBg", name: "rick rubin" },
   { key: "mcdull", href: "https://en.wikipedia.org/wiki/My_Life_as_McDull", loved: true, name: "mcdull", meta: "animation" },
 
   { key: "naval", href: "https://navalmanack.s3.amazonaws.com/Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf", loved: true, name: "the almanack of naval ravikant", meta: "book" },
