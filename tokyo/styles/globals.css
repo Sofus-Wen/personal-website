@@ -433,3 +433,23 @@ section nav {
   color: var(--muted);
   font-style: italic;
 }
+
+/* Linked entries in the inspiration list stay quiet: body colour with a faint
+   underline, so a fully linked list does not turn solid blue. Red entries
+   keep the accent colour. */
+.content-list a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 0.2em;
+}
+
+.content-list a:hover {
+  color: var(--link-hover);
+  text-decoration-color: currentColor;
+}
+
+.content-list .loved a,
+.content-list .loved a:hover {
+  color: var(--accent);
+}
